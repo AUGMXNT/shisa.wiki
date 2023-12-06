@@ -84,3 +84,22 @@ Also, while we are releasing our higher quality machine-translated dataset with 
 * A good list of general datasets: https://github.com/Zjh-819/LLMDataHub
 * A discussion on better pre-training filtering: https://www.reddit.com/r/LocalLLaMA/comments/17om8xf/redpajamadatav2_is_incredible/
 * For base models, we found [llm-jp-eval](https://github.com/llm-jp/llm-jp-eval) to be quite useful as a fast, wide-ranging JA benchmark eval that was recently published. We were a bit confused though, as it was published with a [llm-jp-leaderboard](http://wandb.me/llm-jp-leaderboard) with their own "jaster" fine tunes sitting on top without additional commentary (also sitting near the top of the [Nejumi LLM evals](https://wandb.ai/wandb/LLM_evaluation_Japan/reports/Nejumi-LLM---Vmlldzo0NTUzMDE2?accessToken=u1ttt89al8oo5p5j12eq3nldxh0378os9qjjh14ha1yg88nvs5irmuao044b6eqa)). When we reviewed these "jaster" models however, we found that these universally performed significantly worse than the non-jaster tunes of every model we tried in conversational testing. After some digging, [it seems](https://github.com/llm-jp/llm-jp-sft#for-the-13b-model-single-node-single-a100-40gb-gpu-1) that benchmark train data makes up ~60% of the tuning data being fed at a high LR (or 100% for the non llm-jp "jaster" tunes?). In any case, while an interesting pre-Goodhart's Lawing of the benchmark, we're still left a bit confused. More interestingly, in our ablation testing, we found that training with a percentage of benchmark train in the mix gave better (manually native speaker reviewed) results that when tested without. We speculate that as a smaller part of our process and at a lower LR, the additional good JA tokens outweighs negative effects of the SFT answers). Also, that the rest of our training set includes extended and multi-turn answers while the "jaster" tunes do not.
+
+## Addendum: Ablation
+As we were finishing up our [Shisa 7B](https://huggingface.co/augmxnt/shisa-7b-v1) tunes, one thing I tried queuing up was doing up some ablations. Here are some [JA MT-Bench](https://github.com/Stability-AI/FastChat) results from some ablations we did.
+
+First, we run our [shisa-base-7b-v1](shisa-7b-base-v1) model with a tune w/ our `allsources-v0.4` tuning set vs using the [training sets listed by Japanese Stable LM Instruct Gamma 7B](https://huggingface.co/stabilityai/japanese-stablelm-instruct-gamma-7b#training-datasets):
+
+| Model                          | Score |
+| ------------------------------ | ----- |
+| shisa-base-7b-allsources-v0.4  |  5.68 |
+| shisa-base-7b-jaslmg-instruct  |  4.42 |
+
+Then, we do the reverse and take the [Japanese Stable LM Base Gamma 7B](https://huggingface.co/stabilityai/japanese-stablelm-base-gamma-7b) (Mistral 7B w/ 100B JA token additional pre-training) and apply again our `allsources-v0.4` training set:
+
+| Model                          | Score |
+| ------------------------------ | ----- |
+| shisa-gamma-7b-allsources-v0.4 |  5.65 |
+| ja-stablelm-instruct-gamma-7b* |  4.01 |
+
+This is encouraging in the sense that it suggest that our tuning set can be effective in increasing the performance of potentially any JA pre-training model, and that our base model, with only 8B JA additional tokens of pre-training (>10X less!) can score equivalently/better with either good or bad fine-tuning data. 
