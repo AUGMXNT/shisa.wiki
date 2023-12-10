@@ -4,6 +4,10 @@ Here we publish ongoing notes for Shisa, our attempt to efficiently train better
 
 *We are currently in the process of publishing more, so check back soon*
 ## Releases
+* [shisa-7b-v1](https://huggingface.co/augmxnt/shisa-7b-v1) - first version of our fine-tuned general chat model
+  * [shisa-7B-v1-AWQ](https://huggingface.co/TheBloke/shisa-7B-v1-AWQ) - AWQ quants courtesy of @TheBloke
+  * [shisa-7B-v1-GPTQ](https://huggingface.co/TheBloke/shisa-7B-v1-GPTQ) - GPTQ quants courtesy of @TheBloke
+  * [shisa-7b-v1-gguf](https://huggingface.co/mmnga/shisa-7b-v1-gguf) - GGUF quants courtesy of @mmnga who had a fancy custom convert.py that works around [llama.cpp's BPE issues](https://github.com/ggerganov/llama.cpp/issues/4360)
 * [shisa-base-7b-v1](https://huggingface.co/augmxnt/shisa-base-7b-v1) - our base model w/ an extended tokenizer and additional JA pre-training
 * [shisa-pretrain-en-ja-v1](https://huggingface.co/datasets/augmxnt/shisa-pretrain-en-ja-v1) - our pre-training data set
 * [ultra-orca-boros-en-ja](https://huggingface.co/datasets/jondurbin/ultra-orca-boros-en-ja) - a synthetically generated, machine-translated, programmatically validated JA/EN fine-tuning dataset
@@ -11,7 +15,8 @@ Here we publish ongoing notes for Shisa, our attempt to efficiently train better
 * [Shisa repository](https://github.com/AUGMXNT/shisa) - this includes our translation, dataset generation, training, and evaluation code
 
 ## Notes
-* 2023-12-04 [A Review of Public Japanese Training Sets](A-Review-of-Public-Japanese-Training-Sets)
+* 2023-12-09 [npaka](https://note.com/npaka/) shares instructions on getting Shisa 7B running on Google Colab (JA): [Google Colab で Shisa 7B を試す](https://note.com/npaka/n/n24c44bc4bfd6)
+* 2023-12-04 [A Review of Public Japanese Training Sets](A-Review-of-Public-Japanese-Training-Sets) - our review of existing datasets we found and our analysis of the data quality of some of the most commonly used instruct tuning datasets
 
 ---
 ## Shi-chan and Sa-chan/シーちゃんとサーちゃん
