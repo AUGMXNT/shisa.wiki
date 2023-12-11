@@ -44,5 +44,6 @@ See: https://github.com/AUGMXNT/inference-benchmark for benchmarks
 * Turn Elyza 100 tasks `into tasks.json` w/ custom judging rubric (may need to extend format?)
 
 # Bigger runs
-* Qwen-72B (Qwen License)
+* [DeepSeek LLM 67B](https://huggingface.co/deepseek-ai/deepseek-llm-67b-base) (MIT License)
+* [Qwen-72B](https://huggingface.co/Qwen/Qwen-72B) (Qwen License)
 * Mixtral 8x7B (Apache 2.0) - should more a single expert be tuned
