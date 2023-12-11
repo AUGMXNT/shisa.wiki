@@ -1,0 +1,48 @@
+# Areas of Improvement
+
+## Code cleanup
+* Setup black, gitleaks hooks
+* Move code around so it make sense
+* Setup .gitignore working dirs
+* 1-click cloud deploy containers for training, evals
+
+## Language leakage
+* Run sweeps w/ different parameters to determine best sampling settings to minimize leakage
+* Reduced tokenizer size testing for language leakage (maybe not a problem if not using extended Tokenizer)
+
+## Instruction following
+* Compare English vs Japanese instruction following
+
+## Language steerability
+* Training samples of reply in Japanese, reply in English, reply in the language the user speaks, etc.
+* Multi-turn training with language switching within turns
+
+# Training Data
+
+## Tuning diversity
+* See: https://github.com/jondurbin/bagel
+* Mix up instruction formats/formatting
+
+## Language prefs
+* Review % of translate to JA/EN
+* Potentially take Snow/translation datasets (and our own data sets) and swap w/ automated variations of Reply in English/Japanese, appended/prepended
+
+## DPO Review
+* DPO quality *really* needs manual review - LLM as judge... needs sanity checking, lots of errata
+* DPO vs KTO? https://twitter.com/ethayarajh/status/1732837520784957476
+
+# Evals
+See: https://github.com/AUGMXNT/inference-benchmark for benchmarks
+
+
+
+## llm_judge fork
+* Swap to lm-eval vLLM for fast inference (or OpenAI API w/ llama.cpp GGUF, ExLlamaV2, MLC, etc) - 50X faster than HF Transformers
+* Keep data format
+* OpenAI API 1.0+
+* Make compatible w/ shisa-eval-server (human eval)
+* Turn Elyza 100 tasks `into tasks.json` w/ custom judging rubric (may need to extend format?)
+
+# Bigger runs
+* Qwen-72B (Qwen License)
+* Mixtral 8x7B (Apache 2.0) - should more a single expert be tuned
