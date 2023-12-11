@@ -31,10 +31,13 @@
 * DPO quality *really* needs manual review - LLM as judge... needs sanity checking, lots of errata
 * DPO vs KTO? https://twitter.com/ethayarajh/status/1732837520784957476
 
+## Pre-Training
+* 12B vs 8B, but maybe try a fine-tune w/o on bigger models to start with
+* Curriculum Training https://twitter.com/stablequan/status/1734057289542484038
+
+
 # Evals
 See: https://github.com/AUGMXNT/inference-benchmark for benchmarks
-
-
 
 ## llm_judge fork
 * Swap to lm-eval vLLM for fast inference (or OpenAI API w/ llama.cpp GGUF, ExLlamaV2, MLC, etc) - 50X faster than HF Transformers
