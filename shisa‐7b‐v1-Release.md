@@ -52,3 +52,4 @@ Uh, since I don't have anywhere else to put it
 * https://twitter.com/jaguring1
 * https://twitter.com/WMjjRpISUEt2QZZ -mmmnga (quants)
 * https://twitter.com/shi3z - JA MT-Bench benchmarks
+* https://twitter.com/peacej - head of JP Stability AI
