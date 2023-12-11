@@ -102,7 +102,10 @@ Then, we do the reverse and take the [Japanese Stable LM Base Gamma 7B](https://
 | shisa-gamma-7b-allsources-v0.4 |  5.65 |
 | ja-stablelm-instruct-gamma-7b* |  4.01 |
 
-This is encouraging in the sense that it suggest that our tuning set can be effective in increasing the performance of potentially any JA pre-training model, and that our base model, with only 8B JA additional tokens of pre-training (>10X less!) can score equivalently/better with either good or bad fine-tuning data. 
+This is encouraging in the sense that it suggests that our tuning set can be effective in increasing the performance of potentially any JA pre-training model, and that our base model, with only 8B JA additional tokens of pre-training (>10X less than the Gamma model) can score competitively, with either "good" or "bad" fine-tuning data. 
 
 ## 2023-12-07: LIAT AIP @ RIKEN
 I was passed a link to [LLMのための日本語インストラクションデータ作成プロジェクト](https://liat-aip.sakura.ne.jp/wp/llm%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E4%BD%9C%E6%88%90/). There is apparently a new "Joint Research" project for developing a new commercially licensed fine-tuning data set underway (ETA March 2024). Interesting and worth noting, although I think an open-source set would be better, faster to build, and could be scaled much larger than their project.
+
+## 2023-12-11 JA Translation Rating
+Back in June apparently, a JP developer @Sakkusakumura did BERTScoring by retranslating text to rate. I have some doubts on the exact approach since you could just be adding uncertainty of the JA-EN translation compounded onto the original EN-JA, but it's still interesting: https://twitter.com/Sakkusakumura/status/1674273868897288193
