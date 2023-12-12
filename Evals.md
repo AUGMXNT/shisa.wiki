@@ -6,7 +6,22 @@ As we were working with a variety of different cloud instances over time, we for
 * [Japanese MT-Bench](https://github.com/AUGMXNT/FastChat) - the FastChat codebase is super gnarly and I couldn't figure out their prompt-picking algo so I wedged in what we needed. It's also slow as heck and really needs to be replaced...
 
 
-## llm-jp-eval
+## Review of Evals
+
+[llm-jp-eval](https://github.com/AUGMXNT/llm-jp-eval) - as in the [DATASET.md](https://github.com/llm-jp/llm-jp-eval/blob/main/DATASET.md), basically about a dozen reading comprehension style tests (more are being added atm)
+
+[Rakuda](https://github.com/AUGMXNT/japanese-llm-ranking) is interesting, basically an adaptation of MT-Bench llm_judge code bout using pairwise comparison ranking nstead, and with Japanese oriented Q&A.
+
+
+## Evals to Make
+* Combined Task comparison
+* JA output fluency error rate. (char rate)
+* EN/JA leakage testing (char rate)
+
+
+
+## Results
+### llm-jp-eval
 I ran a *lot* of `llm-eval-jp` benchmarks as sanity checks and baselines. The original `llm-jp-eval` sheet started with LLM-jp's [original leaderboard](https://wandb.ai/llm-jp-eval/test-eval/reports/llm-jp-eval---Vmlldzo1NzE0NjA1?accessToken=s09hm7xrqg43ls8i25am6t0r7iwjpninwzeelqqgbx53zivlm9s04ixfpv3xgiwm) with some validation tests on models there to make sure that it was running but [grew to include a lot more data](https://docs.google.com/spreadsheets/d/1L8fgOpCGa465pqv8OB8dkYPwGQQbdCvDFat3OrkXBBg/edit#gid=1917150675)
 
 ## HuggingFace Leaderboard Output
