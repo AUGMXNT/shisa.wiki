@@ -42,6 +42,9 @@
 ](https://arxiv.org/abs/2312.01500)
 * [Hyperpolyglot LLMs: Cross-Lingual Interpretability in Token Embeddings](https://arxiv.org/abs/2311.18034)
 * [How Multilingual is Multilingual LLM?](https://arxiv.org/abs/2311.09071)
+* [Breaking the Language Barrier: Improving Cross-Lingual Reasoning with Structured Self-Attention](https://arxiv.org/abs/2310.15258)
+  * https://twitter.com/negarforoutan/status/1729948795146748334
+  * https://github.com/negar-foroutan/multilingual-code-switched-reasoning
 * [Not All Languages Are Created Equal in LLMs: Improving Multilingual Capability by Cross-Lingual-Thought Prompting](https://arxiv.org/abs/2305.07004v1)
 
 # Evals
