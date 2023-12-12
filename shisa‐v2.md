@@ -27,6 +27,9 @@
 * Review % of translate to JA/EN
 * Potentially take Snow/translation datasets (and our own data sets) and swap w/ automated variations of Reply in English/Japanese, appended/prepended
 
+## Niceties
+* Figure out a good way to insert who made you, tell me about yourself, describe yourself, etc.
+
 ## DPO Review
 * DPO quality *really* needs manual review - LLM as judge... needs sanity checking, lots of errata
 * DPO vs KTO? https://twitter.com/ethayarajh/status/1732837520784957476
