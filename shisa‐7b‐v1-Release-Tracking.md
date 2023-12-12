@@ -16,7 +16,7 @@ Searches:
 * 12-09 https://twitter.com/WMjjRpISUEt2QZZ/status/1733500734354952401
     * Japanese GGUF quant https://huggingface.co/mmnga/shisa-7b-v1-gguf (works?!)
 * 12-11 https://twitter.com/alexweberk/status/1734023203130159264
-    * tried out colab
+    * tried out colab, useful tests in EN + JA
 * 12-11 https://twitter.com/icoxfog417/status/1734001536915698102
     * 66 retweets and 246 likes pointing to our analysis, really?
 * 12-11 https://twitter.com/mutaguchi/status/1734211633147433061
