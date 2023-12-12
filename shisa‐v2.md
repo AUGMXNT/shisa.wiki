@@ -64,3 +64,9 @@ See: https://github.com/AUGMXNT/inference-benchmark for benchmarks
 * [DeepSeek LLM 67B](https://huggingface.co/deepseek-ai/deepseek-llm-67b-base) (MIT License)
 * [Qwen-72B](https://huggingface.co/Qwen/Qwen-72B) (Qwen License)
 * Mixtral 8x7B (Apache 2.0) - should more a single expert be tuned
+
+# Misc
+
+## Improved HF Space?
+See:
+* https://huggingface.co/spaces/BlinkDL/RWKV-Gradio-2
