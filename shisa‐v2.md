@@ -35,6 +35,14 @@
 * 12B vs 8B, but maybe try a fine-tune w/o on bigger models to start with
 * Curriculum Training https://twitter.com/stablequan/status/1734057289542484038
 
+## Relevant New Research
+* [Order Matters in the Presence of Dataset Imbalance for Multilingual Learning
+](https://huggingface.co/papers/2312.06134)
+* [Unsupervised Approach to Evaluate Sentence-Level Fluency: Do We Really Need Reference?
+](https://arxiv.org/abs/2312.01500)
+* [Hyperpolyglot LLMs: Cross-Lingual Interpretability in Token Embeddings](https://arxiv.org/abs/2311.18034)
+* [How Multilingual is Multilingual LLM?](https://arxiv.org/abs/2311.09071)
+* [Not All Languages Are Created Equal in LLMs: Improving Multilingual Capability by Cross-Lingual-Thought Prompting](https://arxiv.org/abs/2305.07004v1)
 
 # Evals
 See: https://github.com/AUGMXNT/inference-benchmark for benchmarks
