@@ -13,7 +13,7 @@ We have our own dirty fork created [primarily to apply proper prompt formatting]
 | **shisa-7b-v1**                              | **5.02** |
 | shisa-bad-7b-v1                                   | 4.42 |
 | ELYZA-japanese-Llama-2-7b-fast-instruct*          | 4.86 |
-| tokyotech-llm_Swallow-7b-instruct-hf 1            | 4.03 |
+| tokyotech-llm_Swallow-7b-instruct-hf              | 4.03 |
 | ja-stablelm-instruct-gamma-7b*                    | 4.01 |
 | japanese-stablelm-instruct-alpha-7b*              | 2.74 |
 | Mistral-7B-OpenOrca-ja*                           | 2.23 |
