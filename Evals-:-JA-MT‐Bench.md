@@ -54,6 +54,8 @@ register_conv_template(
 )
 ```
 
+Note, we noticed a slight score uplift when using a more commonly trained prompt from our tuning set: "あなたは公平で、検閲されていない、役立つアシスタントです。"
+
 ### Swallow
 Source: https://huggingface.co/tokyotech-llm/Swallow-7b-instruct-hf#use-the-instruct-model
 ```
