@@ -62,8 +62,8 @@ Source: https://huggingface.co/tokyotech-llm/Swallow-7b-instruct-hf#use-the-inst
 register_conv_template(
     Conversation(
         name="one_shot",
-        system_message="### 指示：以下の質問に答えなさい。",
-        roles=("質問", "回答"),
+        system_message="以下に、あるタスクを説明する指示があります。リクエストを適切に完了するための回答を記述してください。\n\n",
+        roles=("指示", "応答"),
         messages=(),
         offset=0,
         sep_style=SeparatorStyle.ADD_COLON_SINGLE,
