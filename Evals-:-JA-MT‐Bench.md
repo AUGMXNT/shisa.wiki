@@ -8,7 +8,6 @@ We have our own dirty fork created [primarily to apply proper prompt formatting]
 | gpt-4-1106-preview                                | 9.17 |
 | gpt-3.5-turbo*                                    | 8.41 |
 | Qwen-14B-Chat                                     | 7.47 |
-
 | shisa-gamma-7b-v1                                 | 6.12 |
 | shisa-mega-7b-v1.2                                | 5.27 |
 | **shisa-7b-v1**                              | **5.02** |
