@@ -1,0 +1,52 @@
+[Japanese MT-Bench](https://github.com/Stability-AI/FastChat/tree/jp-stable/fastchat/llm_judge) is a fork by StabilityAI JP of [LM-SYS's MT-Bench code](https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge)
+
+We have our own dirty fork created [primarily to apply proper prompt formatting](https://github.com/AUGMXNT/FastChat/commits/jp-stable/) when testing different models (based on the published model cards). Using the proper prompts makes a huge difference in JA MT-Bench scores.
+
+| Model                                             | Score |
+| ------------------------------------------------- | ---- |
+| gpt-4-0613                                        | 9.40 |
+| gpt-4-1106-preview                                | 9.17 |
+| gpt-3.5-turbo*                                    | 8.41 |
+| Qwen-14B-Chat                                     | 7.47 |
+
+| shisa-gamma-7b-v1                                 | 6.12 |
+| shisa-mega-7b-v1.2                                | 5.27 |
+| **shisa-7b-v1**                              | **5.02** |
+| shisa-bad-7b-v1                                   | 4.42 |
+| ELYZA-japanese-Llama-2-7b-fast-instruct*          | 4.86 |
+| tokyotech-llm_Swallow-7b-instruct-hf 1            | 4.03 |
+| ja-stablelm-instruct-gamma-7b*                    | 4.01 |
+| japanese-stablelm-instruct-alpha-7b*              | 2.74 |
+| Mistral-7B-OpenOrca-ja*                           | 2.23 |
+| youri-7b-chat*                                    | 2.00 |
+| Mistral-7B-Instruct-v0.1*                         | 1.78 |
+| llm-jp-13b-instruct-full-jaster-dolly-oasst-v1.0* | 1.31 |
+| houou-instruction-7b-v1                           | 1.02 |
+| llm-jp-13b-instruct-full-jaster-dolly-oasst-v1.0  | 1.0  |
+| llm-jp-13b-instruct-full-jaster-v1.0              | 1.0  |
+
+*(Marked JA MT-Bench results in this section are [sourced from shi3z](https://note.com/shi3zblog/n/n6b2ac5874021))*
+
+## Prompt Templates
+I'm not a fan of how FastChat does it's prompt routing or application (HF Transformers' new Jinja-based chat templating I believe is much better), but for our testing a best effort was attempted to exactly replicate the templating from the Model Cards for each model. (I couldn't get llm-jp-13b to generate good answers no matter what I tried, Houou also was generating bad answers). Answers are checked into our repo for those curious.
+
+The `fastchat/conversation.py` is modified directly to add the appropriate templating.
+
+### Shisa
+We override the `llama-2` template:
+```
+register_conv_template(
+    Conversation(
+        system_message="あなたは役立つアシスタントです。",
+        name="llama-2",
+        system_template="[INST] <<SYS>>\n{system_message}\n<</SYS>>\n\n",
+        roles=("[INST]", "[/INST]"),
+        messages=(),
+        offset=0,
+        sep_style=SeparatorStyle.LLAMA2,
+        sep=" ",
+        sep2=" </s><s>",
+        stop_token_ids=[2],
+    )
+)
+```
