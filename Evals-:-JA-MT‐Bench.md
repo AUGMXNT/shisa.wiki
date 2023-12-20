@@ -1,6 +1,8 @@
 [Japanese MT-Bench](https://github.com/Stability-AI/FastChat/tree/jp-stable/fastchat/llm_judge) is a fork by StabilityAI JP of [LM-SYS's MT-Bench code](https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge)
 
-We have our own dirty fork created [primarily to apply proper prompt formatting](https://github.com/AUGMXNT/FastChat/commits/jp-stable/) when testing different models (based on the published model cards). Using the proper prompts makes a huge difference in JA MT-Bench scores.
+We have our own dirty fork created [primarily to apply proper prompt formatting](https://github.com/AUGMXNT/FastChat/commits/jp-stable/) when testing different models (based on the published model cards).
+
+We've found using the proper prompts makes a huge difference in JA MT-Bench scores.
 
 | Model                                             | Score |
 | ------------------------------------------------- | ---- |
@@ -29,7 +31,7 @@ We have our own dirty fork created [primarily to apply proper prompt formatting]
 ## Prompt Templates
 I'm not a fan of how FastChat does it's prompt routing or application (HF Transformers' new Jinja-based chat templating I believe is much better), but for our testing a best effort was attempted to exactly replicate the templating from the Model Cards for each model. (I couldn't get llm-jp-13b to generate good answers no matter what I tried, Houou also was generating bad answers). Answers are checked into our repo for those curious.
 
-The `fastchat/conversation.py` is modified directly to add the appropriate templating.
+The `fastchat/conversation.py` is modified directly to add the appropriate templating. The plan is to catalog prompts here, but otherwise, look at our fork codebase.
 
 ### Shisa
 Source: https://huggingface.co/augmxnt/shisa-7b-v1#usage
