@@ -16,7 +16,7 @@ We've found using the proper prompts makes a huge difference in JA MT-Bench scor
 | **shisa-7b-v1**                               | **5.02** |
 | ELYZA-japanese-Llama-2-7b-fast-instruct*          | 4.86 |
 | shisa-bad-7b-v1                                   | 4.42 |
-| tokyotech-llm_Swallow-7b-instruct-hf              | 4.03 |
+| tokyotech-llm_Swallow-7b-instruct-hf              | 4.21 |
 | ja-stablelm-instruct-gamma-7b*                    | 4.01 |
 | japanese-stablelm-instruct-alpha-7b*              | 2.74 |
 | Mistral-7B-OpenOrca-ja*                           | 2.23 |
@@ -62,12 +62,12 @@ Source: https://huggingface.co/tokyotech-llm/Swallow-7b-instruct-hf#use-the-inst
 register_conv_template(
     Conversation(
         name="one_shot",
-        system_message="以下に、あるタスクを説明する指示があります。リクエストを適切に完了するための回答を記述してください。\n\n",
+        system_message="以下に、あるタスクを説明する指示があります。リクエストを適切に完了するための回答を記述してください。",
         roles=("指示", "応答"),
         messages=(),
         offset=0,
         sep_style=SeparatorStyle.ADD_COLON_SINGLE,
-        sep=" ### ",
+        sep="\n\n### ",
         sep2="</s>",
         stop_str="###",
     )
