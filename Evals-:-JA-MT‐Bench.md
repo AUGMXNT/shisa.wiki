@@ -32,6 +32,7 @@ I'm not a fan of how FastChat does it's prompt routing or application (HF Transf
 The `fastchat/conversation.py` is modified directly to add the appropriate templating.
 
 ### Shisa
+Source: https://huggingface.co/augmxnt/shisa-7b-v1#usage
 We override the `llama-2` template:
 ```
 register_conv_template(
@@ -46,6 +47,24 @@ register_conv_template(
         sep=" ",
         sep2=" </s><s>",
         stop_token_ids=[2],
+    )
+)
+```
+
+### Swallow
+Source: https://huggingface.co/tokyotech-llm/Swallow-7b-instruct-hf#use-the-instruct-model
+```
+register_conv_template(
+    Conversation(
+        name="one_shot",
+        system_message="### 指示：以下の質問に答えなさい。",
+        roles=("質問", "回答"),
+        messages=(),
+        offset=0,
+        sep_style=SeparatorStyle.ADD_COLON_SINGLE,
+        sep=" ### ",
+        sep2="</s>",
+        stop_str="###",
     )
 )
 ```
