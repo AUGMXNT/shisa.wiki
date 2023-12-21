@@ -11,10 +11,12 @@ We've found using the proper prompts makes a big (usually 1+ point) difference i
 | gpt-3.5-turbo*                                    | 8.41 |
 | Qwen-14B-Chat                                     | 7.47 |
 | shisa-gamma-7b-v1                                 | 6.12 |
+| shisa-7B-v1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/shisa-7B-v1-GPTQ)) | 5.35 |
 | shisa-mega-7b-v1.2                                | 5.27 |
 | **shisa-7b-v1 (full prompt)**                 | **5.23** |
 | Swallow-13b-instruct-hf                           | 5.17 |
 | **shisa-7b-v1**                               | **5.02** |
+| shisa-7B-v1-AWQ ([q4-gs128](https://huggingface.co/TheBloke/shisa-7B-v1-AWQ)) | 4.78 |
 | ELYZA-japanese-Llama-2-7b-fast-instruct*          | 4.86 |
 | shisa-bad-7b-v1                                   | 4.42 |
 | Swallow-7b-instruct-hf                            | 4.21 |
