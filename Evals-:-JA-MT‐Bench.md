@@ -62,7 +62,7 @@ Source: https://huggingface.co/tokyotech-llm/Swallow-7b-instruct-hf#use-the-inst
 ```
 register_conv_template(
     Conversation(
-        name="one_shot",
+        name="swallow",
         system_message="以下に、あるタスクを説明する指示があります。リクエストを適切に完了するための回答を記述してください。",
         roles=("指示", "応答"),
         messages=(),
