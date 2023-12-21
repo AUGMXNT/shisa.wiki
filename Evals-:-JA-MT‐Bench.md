@@ -13,10 +13,11 @@ We've found using the proper prompts makes a huge difference in JA MT-Bench scor
 | shisa-gamma-7b-v1                                 | 6.12 |
 | shisa-mega-7b-v1.2                                | 5.27 |
 | **shisa-7b-v1 (full prompt)**                 | **5.23** |
+| Swallow-13b-instruct-hf                           | 5.17 |
 | **shisa-7b-v1**                               | **5.02** |
 | ELYZA-japanese-Llama-2-7b-fast-instruct*          | 4.86 |
 | shisa-bad-7b-v1                                   | 4.42 |
-| tokyotech-llm_Swallow-7b-instruct-hf              | 4.21 |
+| Swallow-7b-instruct-hf                            | 4.21 |
 | ja-stablelm-instruct-gamma-7b*                    | 4.01 |
 | japanese-stablelm-instruct-alpha-7b*              | 2.74 |
 | Mistral-7B-OpenOrca-ja*                           | 2.23 |
