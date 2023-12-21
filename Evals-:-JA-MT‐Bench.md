@@ -1,6 +1,6 @@
 [Japanese MT-Bench](https://github.com/Stability-AI/FastChat/tree/jp-stable/fastchat/llm_judge) is a fork by StabilityAI JP of [LM-SYS's MT-Bench code](https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge)
 
-We have our own dirty fork created [primarily to apply proper prompt formatting](https://github.com/AUGMXNT/FastChat/commits/jp-stable/) when testing different models (based on the published model cards).
+We have our own dirty fork created [primarily to apply proper prompt formatting](https://github.com/AUGMXNT/FastChat/commits/jp-stable/) when testing different models (based on the published model cards). For larger models for optimized inference, I am working on a refactor/rewrite [llm-judge](https://github.com/AUGMXNT/llm-judge) that is significantly (20X+) faster in generating answers by using [vLLM](https://github.com/vllm-project/vllm) for inference. With improved batching this [should climb to 50X+](https://github.com/yuzu-ai/japanese-llm-ranking/commit/a8f8bded9f46b20e113d84f92184a6f680eab315).
 
 We've found using the proper prompts makes a huge difference in JA MT-Bench scores.
 
