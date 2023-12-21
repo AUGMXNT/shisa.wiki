@@ -8,6 +8,14 @@ Rinna has released new Qwen-based models (150K Qwen tokenizer, +66B token pre-tr
 * Benchmarks: https://rinnakk.github.io/research/benchmarks/lm/index.html
 * Instruct model uses a mix of stuff (included mistranslations): https://huggingface.co/rinna/nekomata-14b-instruction
 
+## 2023-12-20 ELYZA-tasks-100 Shootoff
+A very detailed writeup testing out a lot of JA (and a few non-JA) LLMs using GPT-4 judging (with some analysis on that aspect as well). For instruction following, I assume a decent large-sized instruct is pretty necessary to answer many of these questions properly.
+* https://qiita.com/wayama_ryousuke/items/105a164e5c80c150caf1
+* Hey, in the addendum there's shisa-7b-v1: https://qiita.com/wayama_ryousuke/items/105a164e5c80c150caf1#appendix-3-%E3%81%95%E3%82%89%E3%81%AB%E4%BB%96%E3%81%AE%E3%83%A2%E3%83%87%E3%83%AB%E3%82%82%E8%A9%95%E4%BE%A1%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F
+* Code: https://github.com/Northern-System-Service/gpt4-autoeval
+* Spreadsheet: https://docs.google.com/spreadsheets/d/1nOWtneRdrkxwQbAN0rWmXqiJXR9IXK9lVkyDjQTqNGc/edit#gid=1023787356
+
+
 ## 2023-12-19 Swallow
 * Site: https://tokyotech-llm.github.io/
 * Announcement: https://tokyotech-llm.github.io/swallow-llama
