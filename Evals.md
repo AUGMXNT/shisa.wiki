@@ -4,7 +4,8 @@ As we were working with a variety of different cloud instances over time, we for
   * scripts and outputs are in the `eval` folder in the main repo
 * [Rakuda](https://github.com/AUGMXNT/japanese-llm-ranking) - we created a template for our model, it kept barfing on inferencing and I just ripped it all out to use vLLM, which ended up being 50X faster as well
 * [Japanese MT-Bench](https://github.com/AUGMXNT/FastChat) - the FastChat codebase is super gnarly and I couldn't figure out their prompt-picking algo so I wedged in what we needed. It's also slow as heck and really needs to be replaced...
-
+  * [llm-judge](https://github.com/Northern-System-Service/gpt4-autoeval/compare/main...AUGMXNT:gpt4-autoeval:main) - start of a custom inferencer for MT-Bench-likes
+* [gpt4-autoeval](https://github.com/Northern-System-Service/gpt4-autoeval/compare/main...AUGMXNT:gpt4-autoeval:main) - this adapts a gpt-4 autoeval of ELYZA-100 tasks
 
 ## Review of Evals
 
