@@ -63,3 +63,9 @@ Uh, since I don't have anywhere else to put it:
 * https://twitter.com/shi3z - JA MT-Bench benchmarks
 * https://twitter.com/peacej - head of JP Stability AI
 * https://twitter.com/alexweberk
+* https://twitter.com/kotoba_tech
+* https://twitter.com/jungokasai
+* https://twitter.com/AiXsatoshi
+* https://twitter.com/kazuph
+* https://twitter.com/goto_yuta_
+* https://twitter.com/wayama_ryousuke
