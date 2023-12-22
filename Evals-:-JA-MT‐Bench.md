@@ -13,12 +13,13 @@ Note: Those interested can check out JSONLs of the [answers](https://github.com/
 | gpt-3.5-turbo*                                    | 8.41 |
 | Qwen-72B-Chat                                     | 7.97 |
 | Qwen-14B-Chat                                     | 7.47 |
+| Xwin-LM-70B-V0.1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/Xwin-LM-70B-V0.1-GPTQ)) | 6.48 |
 | shisa-gamma-7b-v1                                 | 6.12 |
 | shisa-7B-v1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/shisa-7B-v1-GPTQ)) | 5.35 |
 | shisa-mega-7b-v1.2                                | 5.27 |
 | **shisa-7b-v1 (full prompt)**                 | **5.23** |
 | Swallow-13b-instruct-hf                           | 5.17 |
-| Swallow-70b-instruct-GPTQ [q4-gs32-actorder](https://huggingface.co/TheBloke/Swallow-70B-instruct-GPTQ) | 5.15 |
+| Swallow-70b-instruct-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/Swallow-70B-instruct-GPTQ)) | 5.15 |
 | **shisa-7b-v1**                               | **5.02** |
 | shisa-7B-v1-AWQ ([q4-gs128](https://huggingface.co/TheBloke/shisa-7B-v1-AWQ)) | 4.78 |
 | ELYZA-japanese-Llama-2-7b-fast-instruct*          | 4.86 |
