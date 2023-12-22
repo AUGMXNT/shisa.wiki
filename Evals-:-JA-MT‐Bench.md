@@ -15,6 +15,7 @@ We've found using the proper prompts makes a big (usually 1+ point) difference i
 | shisa-mega-7b-v1.2                                | 5.27 |
 | **shisa-7b-v1 (full prompt)**                 | **5.23** |
 | Swallow-13b-instruct-hf                           | 5.17 |
+| Swallow-70b-instruct-GPTQ [q4-gs32-actorder](https://huggingface.co/TheBloke/Swallow-70B-instruct-GPTQ) | 5.15 |
 | **shisa-7b-v1**                               | **5.02** |
 | shisa-7B-v1-AWQ ([q4-gs128](https://huggingface.co/TheBloke/shisa-7B-v1-AWQ)) | 4.78 |
 | ELYZA-japanese-Llama-2-7b-fast-instruct*          | 4.86 |
@@ -75,4 +76,8 @@ register_conv_template(
         stop_str="###",
     )
 )
+```
+We've also written a HF `chat_template` of the formatting:
+```
+tokenizer.chat_template = "{% if not add_generation_prompt is defined %}{% set add_generation_prompt = false %}{% endif %}{% for message in messages %}{% if message['role'] == 'system' %}{{ message['content'] + '\n\n' }}{% elif message['role'] == 'user' %}{{'### 指示:\n' + message['content'] + '\n\n'}}{% elif message['role'] == 'assistant' %}{{'### 応答:\n' + message['content'] + '\n\n'}}{% endif %}{% endfor %}{% if add_generation_prompt %}{{ '### 応答:' }}{% endif %}"
 ```
