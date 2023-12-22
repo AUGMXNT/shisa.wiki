@@ -19,6 +19,12 @@ As we were working with a variety of different cloud instances over time, we for
 * JA output fluency error rate. (char rate)
 * EN/JA leakage testing (char rate)
 
+We have a prototype Streamlit Eval Server that's focused on letting you run/analyze ratings:
+* For generations, allow splitting into shorter sections for rating
+* Tests: 100% correct Japanese, Which do you like more, Various rubrics
+* Users - metrics, ratings/stats, favorite, personal win/loss (motivation and filtering)
+* Review: https://www.reddit.com/r/LocalLLaMA/comments/18nn78x/building_an_llm_rating_platform_and_need_criteria/
+
 
 
 ## Results
