@@ -33,3 +33,12 @@ Kazuki Fujii (who worked on training Swallow) published their PEFT, FSDP, PEFT+F
 
 ## 2023-12-14 DeepSpeed Writeup
 So, more useful for Japanese native speakers, but fun code+animated diagrams explaining some DeepSpeed stuff: https://zenn.dev/turing_motors/articles/d00c46a79dc976
+
+## 2023-11-01 NTT LLM - tsuzumi 7B
+NTT's commercial LLM targeted for March 2024 release
+* https://www.rd.ntt/research/LLM_tsuzumi.html
+
+## 2023-08-29 ELYZA-japanese-Llama-2-7b
+* Announcement: https://note.com/elyza/n/na405acaca130
+* Technical Writeup: https://zenn.dev/elyza/articles/2fd451c944649d
+* Evals (ELYZA-100 discussion): https://zenn.dev/elyza/articles/5e7d9373c32a98
