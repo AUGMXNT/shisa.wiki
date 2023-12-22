@@ -12,6 +12,8 @@
 
 
 ## JP AI Twitter
+Curating a list here: https://twitter.com/i/lists/1738064886427734518
+
 * https://twitter.com/_oshizo_ - AI dev, lots of poking around https://note.com/oshizo/
 * https://twitter.com/alexweberk - LLM enthusiast
 * https://twitter.com/hmtd223
@@ -40,7 +42,6 @@
 * https://twitter.com/WMjjRpISUEt2QZZ -mmmnga (quants)
 * https://twitter.com/shi3z - JA MT-Bench benchmarks
 * https://twitter.com/peacej - head of JP Stability AI
-* https://twitter.com/alexweberk
 * https://twitter.com/kotoba_tech
 * https://twitter.com/jungokasai
 * https://twitter.com/AiXsatoshi
