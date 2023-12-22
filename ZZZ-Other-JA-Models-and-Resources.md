@@ -20,11 +20,11 @@ A very detailed writeup testing out a lot of JA (and a few non-JA) LLMs using GP
 * Site: https://tokyotech-llm.github.io/
 * Announcement: https://tokyotech-llm.github.io/swallow-llama
 * Technical Writeup: https://zenn.dev/tokyotech_lm/articles/d6cb3a8fdfc907
-
 * Tokenizer extension to 43176 (I believe that %64 would be better for perf)
 * 100B continued pretrain
 * Instruct models are using the same mistranslations, I've run [JA MT-Bench](https://github.com/AUGMXNT/shisa/wiki/Evals-:-JA-MT%E2%80%90Bench) results that show expected performance
 * I've created the [appropriate chat_template for their instruct format](https://huggingface.co/tokyotech-llm/Swallow-7b-instruct-hf/discussions/2)
+* Some of my notes/testing in https://discord.com/channels/1147858054231105577/1147862078695149608/1187047159468675073
 
 ## 2023-12-18 Kobata-Recipes
 Kazuki Fujii (who worked on training Swallow) published their PEFT, FSDP, PEFT+FSDP recipes. (Aside: FSDP still maybe degrades Mistral so better to use DeepSpeed or for small tunes, Unsloth)
