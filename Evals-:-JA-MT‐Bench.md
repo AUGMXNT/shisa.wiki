@@ -4,11 +4,14 @@ We have our own dirty fork created [primarily to apply proper prompt formatting]
 
 We've found using the proper prompts makes a big (usually 1+ point) difference in JA MT-Bench scores, at least for smaller tuned models.
 
+Note: Those interested can check out JSONLs of the [answers](https://github.com/AUGMXNT/FastChat/tree/jp-stable/fastchat/llm_judge/data/japanese_mt_bench/model_answer) and [judgements](https://github.com/AUGMXNT/FastChat/tree/jp-stable/fastchat/llm_judge/data/japanese_mt_bench/model_judgment/gpt-4_single) for most of the JA MT-Bench runs we've done.
+
 | Model                                             | Score |
 | ------------------------------------------------- | ---- |
 | gpt-4-0613                                        | 9.40 |
 | gpt-4-1106-preview                                | 9.17 |
 | gpt-3.5-turbo*                                    | 8.41 |
+| Qwen-72B-Chat                                     | 7.97 |
 | Qwen-14B-Chat                                     | 7.47 |
 | shisa-gamma-7b-v1                                 | 6.12 |
 | shisa-7B-v1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/shisa-7B-v1-GPTQ)) | 5.35 |
