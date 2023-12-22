@@ -5,6 +5,8 @@ Searches:
 * https://twitter.com/search?q=shisa%207b&src=typed_query&f=live
 
 ## Articles
+* 12-20 https://qiita.com/wayama_ryousuke/items/105a164e5c80c150caf1#appendix-3-%E3%81%95%E3%82%89%E3%81%AB%E4%BB%96%E3%81%AE%E3%83%A2%E3%83%87%E3%83%AB%E3%82%82%E8%A9%95%E4%BE%A1%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F
+  * A great writeup w/ of ELYZA-100 testing, with how Shisa compares
 * 12-09 https://note.com/npaka/n/n24c44bc4bfd6
   * Detailed tutorial on running in a Google Colab
 * 12-10 https://qiita.com/isanakamishiro2/items/f3b09b5f738adf6572cc
