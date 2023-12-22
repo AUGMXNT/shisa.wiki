@@ -1,3 +1,7 @@
+In general the best-maintained resource tracking the latest JA-related LLM stuff is: https://github.com/llm-jp/awesome-japanese-llm/
+
+I'm also now curating a JP AI Twitter List: https://twitter.com/i/lists/1738064886427734518
+
 We'll just use this to track some of the more interesting Japanese releases and write-ups we come across:
 
 ## 2023-12-21 Nekomata
