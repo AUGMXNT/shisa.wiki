@@ -33,7 +33,6 @@ Note: Those interested can check out JSONLs of the [answers](https://github.com/
 | youri-7b-chat*                                    | 2.00 |
 | Mistral-7B-Instruct-v0.1*                         | 1.78 |
 | llm-jp-13b-instruct-full-jaster-dolly-oasst-v1.0* | 1.31 |
-| nekomata-14b-instruction (load_in_8bit)           | 1.19 |
 | houou-instruction-7b-v1                           | 1.02 |
 | llm-jp-13b-instruct-full-jaster-dolly-oasst-v1.0  | 1.0  |
 | llm-jp-13b-instruct-full-jaster-v1.0              | 1.0  |
