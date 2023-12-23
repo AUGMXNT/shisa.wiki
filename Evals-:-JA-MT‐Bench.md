@@ -13,7 +13,7 @@ Note: Those interested can check out JSONLs of the [answers](https://github.com/
 | gpt-3.5-turbo*                                    | 8.41 |
 | Qwen-72B-Chat                                     | 7.97 |
 | Qwen-14B-Chat                                     | 7.47 |
-| Xwin-LM-70B-V0.1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/Xwin-LM-70B-V0.1-GPTQ)) | 6.48 |
+| Xwin-LM-70B-V0.1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/Xwin-LM-70B-V0.1-GPTQ)) | 6.62 |
 | shisa-gamma-7b-v1                                 | 6.12 |
 | shisa-7B-v1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/shisa-7B-v1-GPTQ)) | 5.35 |
 | shisa-mega-7b-v1.2                                | 5.27 |
