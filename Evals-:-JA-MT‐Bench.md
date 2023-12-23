@@ -4,7 +4,12 @@ We have our own dirty fork created [primarily to apply proper prompt formatting]
 
 We've found using the proper prompts makes a big (usually 1+ point) difference in JA MT-Bench scores, at least for smaller tuned models.
 
-Note: Those interested can check out JSONLs of the [answers](https://github.com/AUGMXNT/FastChat/tree/jp-stable/fastchat/llm_judge/data/japanese_mt_bench/model_answer) and [judgements](https://github.com/AUGMXNT/FastChat/tree/jp-stable/fastchat/llm_judge/data/japanese_mt_bench/model_judgment/gpt-4_single) for most of the JA MT-Bench runs we've done.
+
+
+## Scoreboard
+Treat these with a grain of salt. As mentioned, most of the JA instruction tunes are *extremely* brittle and very sensitive to the exact prompt construction. Also, due to the dynamic nature of both the generations at different temperatures and the `gpt-4` LLM grading, there is inherent variance (with more runs under my belt, I'd say about +/-0.5). For our runs, do `--num-choices 4` but with a variety of inference engines (HF, vLLM, ExLlamaV2).
+
+Those interested in digging into results can check out JSONLs of the [answers](https://github.com/AUGMXNT/FastChat/tree/jp-stable/fastchat/llm_judge/data/japanese_mt_bench/model_answer) and [judgements](https://github.com/AUGMXNT/FastChat/tree/jp-stable/fastchat/llm_judge/data/japanese_mt_bench/model_judgment/gpt-4_single) for most of the JA MT-Bench runs we've done.
 
 | Model                                             | Score |
 | ------------------------------------------------- | ---- |
