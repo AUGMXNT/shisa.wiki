@@ -4,8 +4,6 @@ We have our own dirty fork created [primarily to apply proper prompt formatting]
 
 We've found using the proper prompts makes a big (usually 1+ point) difference in JA MT-Bench scores, at least for smaller tuned models.
 
-
-
 ## Scoreboard
 Treat these with a grain of salt. As mentioned, most of the JA instruction tunes are *extremely* brittle and very sensitive to the exact prompt construction. Also, due to the dynamic nature of both the generations at different temperatures and the `gpt-4` LLM grading, there is inherent variance (with more runs under my belt, I'd say about +/-0.5). For our runs, do `--num-choices 4` but with a variety of inference engines (HF, vLLM, ExLlamaV2).
 
@@ -43,6 +41,11 @@ Those interested in digging into results can check out JSONLs of the [answers](h
 | llm-jp-13b-instruct-full-jaster-v1.0              | 1.0  |
 
 *(Marked JA MT-Bench results in this section are [sourced from shi3z](https://note.com/shi3zblog/n/n6b2ac5874021))*
+
+## More Analysis
+Check out this Jupyter Notebook if you want to see more breakdowns: https://github.com/AUGMXNT/llm-judge/blob/main/analyze.ipynb - you'll need to run it yourself to see the plotly plots.
+
+![Example spider graph of some results](https://raw.githubusercontent.com/wiki/AUGMXNT/shisa/media/ja-comparison.png)
 
 ## Prompt Templates
 I'm not a fan of how FastChat does it's prompt routing or application (HF Transformers' new Jinja-based chat templating I believe is much better), but for our testing a best effort was attempted to exactly replicate the templating from the Model Cards for each model. (I couldn't get llm-jp-13b to generate good answers no matter what I tried, Houou also was generating bad answers). Answers are checked into our repo for those curious.
