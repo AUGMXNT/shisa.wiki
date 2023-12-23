@@ -109,4 +109,6 @@ tokenizer.chat_template = "{% if not add_generation_prompt is defined %}{% set a
 ```
 The incorrect prompt had an `### 応答:` without the last `\n`.
 
-It's worth noting that nekomata-14b-instruction scores significantly worse on JA MT-Bench than Qwen-14B-Chat. More analysis soon.
+It's worth noting that nekomata-14b-instruction scores significantly worse on JA MT-Bench than Qwen-14B-Chat:
+
+![Comparison of Nekomata-14B-Instruct vs Qwen-14B-Chat and Qwen-72B-Chat](https://raw.githubusercontent.com/wiki/AUGMXNT/shisa/media/qwen-comparison.png)
