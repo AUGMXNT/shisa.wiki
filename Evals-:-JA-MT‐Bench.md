@@ -15,7 +15,9 @@ Note: Those interested can check out JSONLs of the [answers](https://github.com/
 | Qwen-14B-Chat                                     | 7.47 |
 | Xwin-LM-70B-V0.1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/Xwin-LM-70B-V0.1-GPTQ)) | 6.62 |
 | shisa-gamma-7b-v1                                 | 6.12 |
+| nekomata-14b-instruction (corrected prompt HF)    | 5.57 |
 | shisa-7B-v1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/shisa-7B-v1-GPTQ)) | 5.35 |
+| nekomata-14b-instruction (corrected prompt)       | 5.30 |
 | shisa-mega-7b-v1.2                                | 5.27 |
 | **shisa-7b-v1 (full prompt)**                 | **5.23** |
 | Swallow-13b-instruct-hf                           | 5.17 |
@@ -86,3 +88,18 @@ We've also written a HF `chat_template` of the formatting:
 ```
 tokenizer.chat_template = "{% if not add_generation_prompt is defined %}{% set add_generation_prompt = false %}{% endif %}{% for message in messages %}{% if message['role'] == 'system' %}{{ message['content'] + '\n\n' }}{% elif message['role'] == 'user' %}{{'### 指示:\n' + message['content'] + '\n\n'}}{% elif message['role'] == 'assistant' %}{{'### 応答:\n' + message['content'] + '\n\n'}}{% endif %}{% endfor %}{% if add_generation_prompt %}{{ '### 応答:' }}{% endif %}"
 ```
+
+### Nekomata 14B
+Source: https://huggingface.co/rinna/nekomata-14b-instruction
+
+An example of how important prompts are, we went from a score of 1.19 to ~5.3-5.6 when we were missing a single `\n` at the end.  For our "corrected" version, we use this prompt:
+```
+以下に、あるタスクを説明する指示があります。リクエストを適切に完了するための回答を記述してください。
+```
+And this `chat_template`:
+```
+tokenizer.chat_template = "{% if not add_generation_prompt is defined %}{% set add_generation_prompt = false %}{% endif %}{% for message in messages %}{% if message['role'] == 'system' %}{{ message['content'] + '\n\n' }}{% elif message['role'] == 'user' %}{{'### 指示:\n' + message['content'] + '\n\n'}}{% elif message['role'] == 'assistant' %}{{'### 応答:\n' + message['content'] + '\n\n'}}{% endif %}{% endfor %}{% if add_generation_prompt %}{{ '### 応答:\n' }}{% endif %}"
+```
+The incorrect prompt had an `### 応答:` without the last `\n`.
+
+It's worth noting that nekomata-14b-instruction scores significantly worse on JA MT-Bench than Qwen-14B-Chat. More analysis soon.
