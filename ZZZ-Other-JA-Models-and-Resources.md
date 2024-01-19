@@ -4,7 +4,7 @@ I'm also now curating a JP AI Twitter List: https://twitter.com/i/lists/17380648
 
 We'll just use this to track some of the more interesting Japanese releases and write-ups we come across:
 
-## 2024-01-15 Kurasu/Qurasu
+## 2024-01-15 Karasu/Qarasu
 Released EOY 2023, but a new announcement here:
 * https://www.lightblue-tech.com/2024/01/15/20240115_news/
 * https://note.com/peter_lightblue/n/ne08a7c8cc47a
@@ -12,7 +12,7 @@ Released EOY 2023, but a new announcement here:
 
 First new model to use some of our dataset:
 * https://huggingface.co/models?dataset=dataset:augmxnt/ultra-orca-boros-en-ja-v1
-* Kurasu 7B is based off of `shisa-7b-v1`
+* Karasu 7B is based off of `shisa-7b-v1`
 
 ## 2023-12-21 Nekomata
 Rinna has released new Qwen-based models (150K Qwen tokenizer, +66B token pre-training). Based on how strong Qwen-14B Chat was, interested to see how this tune compares:
