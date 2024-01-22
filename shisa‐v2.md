@@ -63,6 +63,11 @@ See: https://github.com/AUGMXNT/inference-benchmark for benchmarks
 # Bigger runs
 
 ## Options
+* [Orion 14B](https://huggingface.co/OrionStarAI/Orion-14B-Base)
+** 2.5T tokens, multilingual
+** Efficient tokenizer
+** Apache 2.0
+
 * [Swallow 70B](https://huggingface.co/tokyotech-llm/Swallow-70b-hf)
 ** Llama2 based, Llama license (700MAU)
 ** 7B, 13B, 70B
