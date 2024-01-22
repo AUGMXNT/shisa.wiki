@@ -61,9 +61,27 @@ See: https://github.com/AUGMXNT/inference-benchmark for benchmarks
 * Turn Elyza 100 tasks `into tasks.json` w/ custom judging rubric (may need to extend format?)
 
 # Bigger runs
+
+## Options
+* [Swallow 70B](https://huggingface.co/tokyotech-llm/Swallow-70b-hf)
+** Llama2 based, Llama license (700MAU)
+** 7B, 13B, 70B
+** 70B has GQA, +100B JA pretrain, 46K (JA extended vocab)
+
+https://www.lingyiwanwu.com/yi-license
+
+## Bad Options
 * [DeepSeek LLM 67B](https://huggingface.co/deepseek-ai/deepseek-llm-67b-base) (MIT License)
-* [Qwen-72B](https://huggingface.co/Qwen/Qwen-72B) (Qwen License)
-* [Mixtral 8x7B](https://huggingface.co/mistralai/Mixtral-8x7B-v0.1) (Apache 2.0) - should more a single expert be tuned
+** No commercial limitations, just restriction to lawful, non-military, non-harming minors etc
+** Has a 7B to tune on
+** GQA, 2T EN/CN pretrain, 4K context, 102.4K vocab
+*** en: 4.329528 , ja: 0.852132
+** Oof, bad tokenizer for Japanese
+
+* [Qwen-72B](https://huggingface.co/Qwen/Qwen-72B) (Qwen License) - licensing sucks
+** Can't train derived works
+** 100M MAU
+* [Mixtral 8x7B](https://huggingface.co/mistralai/Mixtral-8x7B-v0.1) (Apache 2.0) - too hard to tune
 
 # Misc
 
