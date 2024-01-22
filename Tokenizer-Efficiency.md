@@ -11,6 +11,7 @@ Japanese efficiency from sampling 50K items (~85M characters) from the JA subset
 | Japanese-GPT-NeoX-3.6B (Rinna)                | rinna/japanese-gpt-neox-3.6b                        |        32000 |             1.83 |
 | Japanese StableLM Beta JAVocab (Stability AI) | stabilityai/japanese-stablelm-base-ja_vocab-beta-7b |        49247 |             1.79 |
 | llm-jp-13b (LLM-jp)                           | [llm-jp/llm-jp-13b-v1.0](https://github.com/llm-jp/llm-jp-tokenizer) | 50570 |    1.65 |
+| Swallow 7B (TokyoTech-LLM)                    | tokyotech-llm/Swallow-7b-hf                         |        43176 |             1.55 |
 | Japanese-Llama-2-7b-fast (ELYZA)              | elyza/ELYZA-japanese-Llama-2-7b-fast                |        45043 |             1.53 |
 | Qwen 14B (Qwen)                               | Qwen/Qwen-14B                                       |       151851 |             1.48 |
 | weblab-10b (Matsuo Lab)                       | EleutherAI/gpt-neox-20b                             |        50254 |             1.00 |
@@ -31,6 +32,7 @@ We also test English efficiency using a sampling of 50K items (~177M characters)
 | CALM2-7B (CyberAgent)                         | cyberagent/calm2-7b                                 |        65000 |             4.12 |
 | Japanese StableLM Beta JAVocab (Stability AI) | stabilityai/japanese-stablelm-base-ja_vocab-beta-7b |        49247 |             4.01 |
 | Japanese StableLM Gamma (Stability AI)        | mistralai/Mistral-7B-v0.1                           |        32000 |             4.01 |
+| Swallow 7B (TokyoTech-LLM)                    | tokyotech-llm/Swallow-7b-hf                         |        43176 |             3.86 |
 | Japanese-Llama-2-7b-fast (ELYZA)              | elyza/ELYZA-japanese-Llama-2-7b-fast                |        45043 |             3.86 |
 | Youri 7B (Rinna)                              | meta-llama/Llama-2-7B                               |        32000 |             3.86 |
 | llm-jp-13b (LLM-jp)                           | [llm-jp/llm-jp-13b-v1.0](https://github.com/llm-jp/llm-jp-tokenizer) | 50570 |   3.79 |
