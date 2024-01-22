@@ -63,30 +63,30 @@ See: https://github.com/AUGMXNT/inference-benchmark for benchmarks
 # Bigger runs
 
 ## Options
-* [Orion 14B](https://huggingface.co/OrionStarAI/Orion-14B-Base)
-** 2.5T tokens, multilingual
-** Efficient tokenizer
-** Apache 2.0
-
-* [Swallow 70B](https://huggingface.co/tokyotech-llm/Swallow-70b-hf)
-** Llama2 based, Llama license (700MAU)
-** 7B, 13B, 70B
-** 70B has GQA, +100B JA pretrain, 46K (JA extended vocab)
-
-https://www.lingyiwanwu.com/yi-license
-
+- [Orion 14B](https://huggingface.co/OrionStarAI/Orion-14B-Base)
+	- 2.5T tokens, multilingual
+	- Efficient tokenizer
+	- Instant commercial license: https://www.orionstar.com/llm-license.html
+	- very high reasoning scores
+- [Swallow 70B](https://huggingface.co/tokyotech-llm/Swallow-70b-hf)
+	- Llama2 based, Llama license (700MAU)
+	- 7B, 13B, 70B
+	- 70B has GQA, +100B JA pretrain, 46K (JA extended vocab)
 ## Bad Options
-* [DeepSeek LLM 67B](https://huggingface.co/deepseek-ai/deepseek-llm-67b-base) (MIT License)
-** No commercial limitations, just restriction to lawful, non-military, non-harming minors etc
-** Has a 7B to tune on
-** GQA, 2T EN/CN pretrain, 4K context, 102.4K vocab
-*** en: 4.329528 , ja: 0.852132
-** Oof, bad tokenizer for Japanese
-
-* [Qwen-72B](https://huggingface.co/Qwen/Qwen-72B) (Qwen License) - licensing sucks
-** Can't train derived works
-** 100M MAU
-* [Mixtral 8x7B](https://huggingface.co/mistralai/Mixtral-8x7B-v0.1) (Apache 2.0) - too hard to tune
+- Yi 34B
+	- Not so efficient
+	- Instant commercial license: https://www.lingyiwanwu.com/yi-license
+	- terrible JA tokenizer
+- [DeepSeek LLM 67B](https://huggingface.co/deepseek-ai/deepseek-llm-67b-base) (MIT License)
+	- No commercial limitations, just restriction to lawful, non-military, non-harming minors etc
+	- Has a 7B to tune on
+	- GQA, 2T EN/CN pretrain, 4K context, 102.4K vocab
+		- en: 4.329528 , ja: 0.852132
+		- Oof, bad tokenizer for Japanese
+- [Qwen-72B](https://huggingface.co/Qwen/Qwen-72B) (Qwen License) - licensing sucks
+	- Can't train derived works
+	- 100M MAU
+- [Mixtral 8x7B](https://huggingface.co/mistralai/Mixtral-8x7B-v0.1) (Apache 2.0) - too hard to tune
 
 # Misc
 
