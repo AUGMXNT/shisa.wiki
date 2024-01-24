@@ -20,6 +20,10 @@ Those interested in digging into results can check out JSONLs of the [answers](h
 | lightblue/karasu-7B-chat | [6.70](https://note.com/peter_lightblue/n/ne08a7c8cc47a) |
 | [chatntq-ja-7b-v1.0](https://huggingface.co/NTQAI/chatntq-ja-7b-v1.0) | [6.65](https://huggingface.co/NTQAI/chatntq-ja-7b-v1.0) |
 | Xwin-LM-70B-V0.1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/Xwin-LM-70B-V0.1-GPTQ)) | 6.62 |
+| shisa-ai/qlora_qwen-14b-chat_sharegpt-clean-ja | 6.62 |
+| shisa-ai/qlora_orion-14b-chat_sharegpt-clean-ja | 6.60 |
+| shisa-ai/qlora_elyza-13b-fast_sharegpt-clean-ja | 6.50 |
+| orionstarai/orion-14b-chat | 6.18 |
 | shisa-gamma-7b-v1 | 6.12 |
 | nekomata-14b-instruction (corrected prompt HF) | 5.57 |
 | shisa-7B-v1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/shisa-7B-v1-GPTQ)) | 5.35 |
