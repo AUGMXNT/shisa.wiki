@@ -33,6 +33,7 @@
 ## DPO Review
 * DPO quality *really* needs manual review - LLM as judge... needs sanity checking, lots of errata
 * DPO vs KTO? https://twitter.com/ethayarajh/status/1732837520784957476
+* [Preference Tuning LLMs with Direct Preference Optimization Methods](https://huggingface.co/blog/pref-tuning)
 
 ## Pre-Training
 * 12B vs 8B, but maybe try a fine-tune w/o on bigger models to start with
