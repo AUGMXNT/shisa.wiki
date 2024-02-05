@@ -35,6 +35,7 @@ Those interested in digging into results can check out JSONLs of the [answers](h
 | **shisa-7b-v1** | **5.02** |
 | shisa-7B-v1-AWQ ([q4-gs128](https://huggingface.co/TheBloke/shisa-7B-v1-AWQ)) | 4.78 |
 | ELYZA-japanese-Llama-2-7b-fast-instruct* | 4.86 |
+| internlm2-chat-20b | 4.63 |
 | shisa-bad-7b-v1 | 4.42 |
 | Swallow-7b-instruct-hf | 4.21 |
 | ja-stablelm-instruct-gamma-7b* | 4.01 |
