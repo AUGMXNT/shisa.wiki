@@ -2,6 +2,9 @@ In general the best-maintained resource tracking the latest JA-related LLM stuff
 
 I'm also now curating a JP AI Twitter List: https://twitter.com/i/lists/1738064886427734518
 
+See also latest HF JA text-generation Models:
+https://huggingface.co/models?pipeline_tag=text-generation&language=ja&sort=modified
+
 We'll just use this to track some of the more interesting Japanese releases and write-ups we come across:
 ## 2024-01-15 Karasu/Qarasu
 Released EOY 2023, but a new announcement here:
