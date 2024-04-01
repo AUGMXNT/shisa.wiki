@@ -11,49 +11,50 @@ Treat these with a grain of salt. As mentioned, most of the JA instruction tunes
 
 Those interested in digging into results can check out JSONLs of the [answers](https://github.com/AUGMXNT/FastChat/tree/jp-stable/fastchat/llm_judge/data/japanese_mt_bench/model_answer) and [judgements](https://github.com/AUGMXNT/FastChat/tree/jp-stable/fastchat/llm_judge/data/japanese_mt_bench/model_judgment/gpt-4_single) for most of the JA MT-Bench runs we've done.
 
-| Model                                                                                                     | Score                                                    |
-| --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| gpt-4-0613                                                                                                | 9.40                                                     |
-| gpt-4-1106-preview                                                                                        | 9.17                                                     |
-| gpt-3.5-turbo*                                                                                            | 8.41                                                     |
-| lightblue/qurasu-14B-chat-plus-unleashed                                                                  | [8.22](https://note.com/peter_lightblue/n/ne08a7c8cc47a) |
-| Qwen-72B-Chat                                                                                             | 7.97                                                     |
-| mixtral-8x7b-instruct (pplx.ai)                                                                           | 7.64                                                     |
-| Qwen-14B-Chat                                                                                             | 7.47                                                     |
-| Qwen1.5-14b-Chat                                                                                          | 7.38                                                     |
-| mistral-7b-instruct-v0.2 (pplx.ai)                                                                        | 6.97                                                     |
-| Senku-70B-Full                                                                                            | 6.85                                                     |
-| lightblue/karasu-7B-chat                                                                                  | [6.70](https://note.com/peter_lightblue/n/ne08a7c8cc47a) |
-| [chatntq-ja-7b-v1.0](https://huggingface.co/NTQAI/chatntq-ja-7b-v1.0)                                     | [6.65](https://huggingface.co/NTQAI/chatntq-ja-7b-v1.0)  |
-| Xwin-LM-70B-V0.1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/Xwin-LM-70B-V0.1-GPTQ))         | 6.62                                                     |
-| shisa-ai/qlora_qwen-14b-chat_sharegpt-clean-ja                                                            | 6.62                                                     |
-| shisa-ai/qlora_orion-14b-chat_sharegpt-clean-ja                                                           | 6.60                                                     |
-| shisa-ai/qlora_elyza-13b-fast_sharegpt-clean-ja                                                           | 6.50                                                     |
-| Yi-34B-Chat-8bits                                                                                         | 6.33                                                     |
-| orionstarai/orion-14b-chat                                                                                | 6.18                                                     |
-| shisa-gamma-7b-v1                                                                                         | 6.12                                                     |
-| nekomata-14b-instruction (corrected prompt HF)                                                            | 5.57                                                     |
-| shisa-7B-v1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/shisa-7B-v1-GPTQ))                   | 5.35                                                     |
-| nekomata-14b-instruction (corrected prompt)                                                               | 5.30                                                     |
-| shisa-mega-7b-v1.2                                                                                        | 5.27                                                     |
-| **shisa-7b-v1 (full prompt)**                                                                             | **5.23**                                                 |
-| Swallow-13b-instruct-hf                                                                                   | 5.17                                                     |
-| Swallow-70b-instruct-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/Swallow-70B-instruct-GPTQ)) | 5.15                                                     |
-| **shisa-7b-v1**                                                                                           | **5.02**                                                 |
-| shisa-7B-v1-AWQ ([q4-gs128](https://huggingface.co/TheBloke/shisa-7B-v1-AWQ))                             | 4.78                                                     |
-| ELYZA-japanese-Llama-2-7b-fast-instruct*                                                                  | 4.86                                                     |
-| internlm2-chat-20b                                                                                        | 4.63                                                     |
-| shisa-bad-7b-v1                                                                                           | 4.42                                                     |
-| Swallow-7b-instruct-hf                                                                                    | 4.21                                                     |
-| ja-stablelm-instruct-gamma-7b*                                                                            | 4.01                                                     |
-| japanese-stablelm-instruct-alpha-7b*                                                                      | 2.74                                                     |
-| Mistral-7B-OpenOrca-ja*                                                                                   | 2.23                                                     |
-| youri-7b-chat*                                                                                            | 2.00                                                     |
-| Mistral-7B-Instruct-v0.1*                                                                                 | 1.78                                                     |
-| llm-jp-13b-instruct-full-jaster-dolly-oasst-v1.0*                                                         | 1.31                                                     |
-| houou-instruction-7b-v1                                                                                   | 1.02                                                     |
-| llm-jp-13b-instruct-full-jaster-dolly-oasst-v1.0                                                          | 1.0                                                      |
-| llm-jp-13b-instruct-full-jaster-v1.0                                                                      | 1.0                                                      |
+
+| Model                                                                                                     | Score                                                    | % JA                                                          |
+| --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------ |
+| gpt-4-0613                                                                                                | 9.40                                                     | 82.61%                                                       |
+| gpt-4-1106-preview                                                                                        | 9.17                                                     | 83.96%                                                       |
+| gpt-3.5-turbo*                                                                                            | 8.41                                                     |                                                              |
+| lightblue/qurasu-14B-chat-plus-unleashed                                                                  | [8.22](https://note.com/peter_lightblue/n/ne08a7c8cc47a) |                                                              |
+| Qwen-72B-Chat                                                                                             | 7.97                                                     | 44.00%                                                       |
+| mixtral-8x7b-instruct (pplx.ai)                                                                           | 7.64                                                     | 27.49%                                                       |
+| Qwen-14B-Chat                                                                                             | 7.47                                                     | 81.54%                                                       |
+| Qwen1.5-14b-Chat                                                                                          | 7.38                                                     | 80.56%                                                       |
+| mistral-7b-instruct-v0.2 (pplx.ai)                                                                        | 6.97                                                     | 29.05%                                                       |
+| Senku-70B-Full                                                                                            | 6.85                                                     | 76.45%                                                       |
+| lightblue/karasu-7B-chat                                                                                  | [6.70](https://note.com/peter_lightblue/n/ne08a7c8cc47a) |                                                              |
+| [chatntq-ja-7b-v1.0](https://huggingface.co/NTQAI/chatntq-ja-7b-v1.0)                                     | [6.65](https://huggingface.co/NTQAI/chatntq-ja-7b-v1.0)  |                                                              |
+| Xwin-LM-70B-V0.1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/Xwin-LM-70B-V0.1-GPTQ))         | 6.62                                                     | 81.71%                                                       |
+| shisa-ai/qlora_qwen-14b-chat_sharegpt-clean-ja                                                            | 6.62                                                     |                                                              |
+| shisa-ai/qlora_orion-14b-chat_sharegpt-clean-ja                                                           | 6.60                                                     |                                                              |
+| shisa-ai/qlora_elyza-13b-fast_sharegpt-clean-ja                                                           | 6.50                                                     |                                                              |
+| Yi-34B-Chat-8bits                                                                                         | 6.33                                                     | 80.72%                                                       |
+| orionstarai/orion-14b-chat                                                                                | 6.18                                                     | 86.08%                                                       |
+| shisa-gamma-7b-v1                                                                                         | 6.12                                                     | 65.01%                                                       |
+| nekomata-14b-instruction (corrected prompt HF)                                                            | 5.57                                                     | 84.91%                                                       |
+| shisa-7B-v1-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/shisa-7B-v1-GPTQ))                   | 5.35                                                     | 86.08%                                                       |
+| nekomata-14b-instruction (corrected prompt)                                                               | 5.30                                                     | 85.09%                                                       |
+| shisa-mega-7b-v1.2                                                                                        | 5.27                                                     | 52.98%                                                       |
+| **shisa-7b-v1 (full prompt)**                                                                             | **5.23**                                                 | **86.86%**                                                   |
+| Swallow-13b-instruct-hf                                                                                   | 5.17                                                     | 87.29%                                                       |
+| Swallow-70b-instruct-GPTQ ([q4-gs32-actorder](https://huggingface.co/TheBloke/Swallow-70B-instruct-GPTQ)) | 5.15                                                     | 85.89%                                                       |
+| **shisa-7b-v1**                                                                                           | **5.02**                                                 |                                                              |
+| shisa-7B-v1-AWQ ([q4-gs128](https://huggingface.co/TheBloke/shisa-7B-v1-AWQ))                             | 4.78                                                     | 87.28%                                                       |
+| ELYZA-japanese-Llama-2-7b-fast-instruct*                                                                  | 4.86                                                     | 84.35%                                                       |
+| internlm2-chat-20b                                                                                        | 4.63                                                     | 74.02%                                                       |
+| shisa-bad-7b-v1                                                                                           | 4.42                                                     | 21.07%                                                       |
+| Swallow-7b-instruct-hf                                                                                    | 4.21                                                     | 82.71%                                                       |
+| ja-stablelm-instruct-gamma-7b*                                                                            | 4.01                                                     |                                                              |
+| japanese-stablelm-instruct-alpha-7b*                                                                      | 2.74                                                     | 74.56%                                                       |
+| Mistral-7B-OpenOrca-ja*                                                                                   | 2.23                                                     | 46.67%                                                       |
+| youri-7b-chat*                                                                                            | 2.00                                                     |                                                              |
+| Mistral-7B-Instruct-v0.1*                                                                                 | 1.78                                                     |                                                              |
+| llm-jp-13b-instruct-full-jaster-dolly-oasst-v1.0*                                                         | 1.31                                                     |                                                              |
+| houou-instruction-7b-v1                                                                                   | 1.02                                                     | 5.42%                                                        |
+| llm-jp-13b-instruct-full-jaster-dolly-oasst-v1.0                                                          | 1.0                                                      | 54.83%                                                       |
+| llm-jp-13b-instruct-full-jaster-v1.0                                                                      | 1.0                                                      | 57.99%                                                       |
 
 *(Marked JA MT-Bench results in this section are [sourced from shi3z](https://note.com/shi3zblog/n/n6b2ac5874021))*
 
