@@ -7,6 +7,8 @@ We've found using the proper prompts makes a big (usually 1+ point) difference i
 ## Scoreboard
 Treat these with a grain of salt. As mentioned, most of the JA instruction tunes are *extremely* brittle and very sensitive to the exact prompt construction. Also, due to the dynamic nature of both the generations at different temperatures and the `gpt-4` LLM grading, there is inherent variance (with more runs under my belt, I'd say about +/-0.5). For our runs, do `--num-choices 4` but with a variety of inference engines (HF, vLLM, ExLlamaV2).
 
+(Also, for non-JA tuned benchmarks, it's important to note that GPT4 judging does not (IMO) adequately mark down cross-lingual contamination or straight out replies in non-Japanese. In the future I will be reanalyzing and may alter the judging prompt to be more strict as well as include a non-JA token % analysis.)
+
 Those interested in digging into results can check out JSONLs of the [answers](https://github.com/AUGMXNT/FastChat/tree/jp-stable/fastchat/llm_judge/data/japanese_mt_bench/model_answer) and [judgements](https://github.com/AUGMXNT/FastChat/tree/jp-stable/fastchat/llm_judge/data/japanese_mt_bench/model_judgment/gpt-4_single) for most of the JA MT-Bench runs we've done.
 
 | Model                                                                                                     | Score                                                    |
@@ -16,8 +18,10 @@ Those interested in digging into results can check out JSONLs of the [answers](h
 | gpt-3.5-turbo*                                                                                            | 8.41                                                     |
 | lightblue/qurasu-14B-chat-plus-unleashed                                                                  | [8.22](https://note.com/peter_lightblue/n/ne08a7c8cc47a) |
 | Qwen-72B-Chat                                                                                             | 7.97                                                     |
+| mixtral-8x7b-instruct (pplx.ai)                                                                           | 7.64                                                     |
 | Qwen-14B-Chat                                                                                             | 7.47                                                     |
 | Qwen1.5-14b-Chat                                                                                          | 7.38                                                     |
+| mistral-7b-instruct-v0.2 (pplx.ai)                                                                        | 6.97                                                     |
 | Senku-70B-Full                                                                                            | 6.85                                                     |
 | lightblue/karasu-7B-chat                                                                                  | [6.70](https://note.com/peter_lightblue/n/ne08a7c8cc47a) |
 | [chatntq-ja-7b-v1.0](https://huggingface.co/NTQAI/chatntq-ja-7b-v1.0)                                     | [6.65](https://huggingface.co/NTQAI/chatntq-ja-7b-v1.0)  |
