@@ -13,6 +13,7 @@ Japanese efficiency from sampling 50K items (~85M characters) from the JA subset
 | ELYZA 13B fast | ELYZA-japanese-Llama-2-13b-fast | 44581 | 1.77 |
 | Orion 14B (OrionStarAI) | OrionStarAI/Orion-14B-Base | 84608 | 1.71 |
 | llm-jp-13b (LLM-jp) | [llm-jp/llm-jp-13b-v1.0](https://github.com/llm-jp/llm-jp-tokenizer) | 50570 | 1.65 |
+| RakutenAI-7B | Rakuten/RakutenAI-7B | 48000 | 1.61 |
 | Swallow 7B (TokyoTech-LLM) | tokyotech-llm/Swallow-7b-hf | 43176 | 1.55 |
 | Japanese-Llama-2-7b-fast (ELYZA) | elyza/ELYZA-japanese-Llama-2-7b-fast | 45043 | 1.53 |
 | Qwen 14B (Qwen) | Qwen/Qwen-14B | 151851 | 1.48 |
