@@ -15,7 +15,8 @@ Here we publish ongoing notes for Shisa, our attempt to efficiently train better
 * [Shisa repository](https://github.com/AUGMXNT/shisa) - this includes our translation, dataset generation, training, and evaluation code
 
 ## Notes
-* 2023-01-15 Congrats to Lightblue on their recent [Karasu/Qarasu model release](https://www.lightblue-tech.com/2024/01/15/20240115_news/) - the 7B builds off of shisa-7b-v1 and both incorporate a subset of our ultra-orca-boros training set. See also Peter Devine's recent writeups ([EN](https://note.com/peter_lightblue/n/ne08a7c8cc47a)/[JA](https://note.com/peter_lightblue/n/n2def04ca0d30))
+* 2024-03-21 [Sakana.ai](https://sakana.ai/) used our [shisa-gamma-7b-v1](https://huggingface.co/augmxnt/shisa-gamma-7b-v1) model as the base JA LLM for their exciting [Evolutionary Model Merge](https://sakana.ai/evolutionary-model-merge/) work and all their "Evo" models. Be sure to check out the paper, [Evolutionary Optimization of Model Merging Recipes](https://huggingface.co/papers/2403.13187)
+* 2024-01-15 Congrats to Lightblue on their recent [Karasu/Qarasu model release](https://www.lightblue-tech.com/2024/01/15/20240115_news/) - the 7B builds off of shisa-7b-v1 and both incorporate a subset of our ultra-orca-boros training set. See also Peter Devine's recent writeups ([EN](https://note.com/peter_lightblue/n/ne08a7c8cc47a)/[JA](https://note.com/peter_lightblue/n/n2def04ca0d30))
 * 2023-12-09 [npaka](https://note.com/npaka/) shares instructions on getting Shisa 7B running on Google Colab (JA): [Google Colab で Shisa 7B を試す](https://note.com/npaka/n/n24c44bc4bfd6)
 * 2023-12-04 [A Review of Public Japanese Training Sets](A-Review-of-Public-Japanese-Training-Sets) - our review of existing datasets we found and our analysis of the data quality of some of the most commonly used instruct tuning datasets
 
