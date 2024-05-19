@@ -1,3 +1,5 @@
+See: [shisa-ai/shisa-v2](https://github.com/shisa-ai/shisa-v2)
+
 # Areas of Improvement
 
 ## Code cleanup
