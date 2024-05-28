@@ -1,3 +1,5 @@
+For the latest test on tokenizer efficiency, see: https://github.com/shisa-ai/shisa-v2/tree/main/eval/tokenizer-efficiency
+
 Japanese efficiency from sampling 50K items (~85M characters) from the JA subset of the [CulturaX](https://huggingface.co/datasets/uonlp/CulturaX) dataset:
 
 | LLM | Tokenizer | Vocab Size | Avg Char/Token |
