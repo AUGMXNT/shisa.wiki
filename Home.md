@@ -4,6 +4,8 @@ Here we publish ongoing notes for Shisa, our attempt to efficiently train better
 
 *We are currently in the process of publishing more, so check back soon*
 ## Releases
+* [2024-05 shisa-v1 ablations](https://huggingface.co/collections/shisa-ai/shisa-v1-6653646c420092799dea0f86) - WIP - the Llama 3 ones are quite good
+* [shisa-gamma-7b-v1](https://huggingface.co/augmxnt/shisa-gamma-7b-v1) - a non-tokenizer extended model based off of the [Japanese Stable LM Base Gamma 7B](https://huggingface.co/stabilityai/japanese-stablelm-base-gamma-7b), that ended up being quite strong (sitting at the top of JP open models on the [Nejumi LLM Leaderboard](https://wandb.ai/wandb-japan/llm-leaderboard/reports/Nejumi-LLM-Leaderboard-Evaluating-Japanese-Language-Proficiency--Vmlldzo2MzU3NzIy) for months)
 * [shisa-7b-v1](https://huggingface.co/augmxnt/shisa-7b-v1) - first version of our fine-tuned general chat model
   * [shisa-7B-v1-AWQ](https://huggingface.co/TheBloke/shisa-7B-v1-AWQ) - AWQ quants courtesy of @TheBloke
   * [shisa-7B-v1-GPTQ](https://huggingface.co/TheBloke/shisa-7B-v1-GPTQ) - GPTQ quants courtesy of @TheBloke
